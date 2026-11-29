@@ -1,0 +1,79 @@
+Daily Finance Brief run 2026-11-29 15:24 Dubai
+
+Sources:
+  The National (Business): 4
+  Gulf News (Business): 5
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 0
+  Zawya (Economy, via Google News): 0
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 0
+  CNBC (Business): 0
+  CNBC (Economy): 0
+  CNBC (Earnings): 0
+  CNBC (Investing): 0
+  WSJ (Markets): 3
+  WSJ (US Business): 11
+  WSJ (Economy): 1
+  New York Times (Business): 5
+  New York Times (Economy): 0
+  New York Times (DealBook): 0
+  South China Morning Post (Business): 4
+  South China Morning Post (China Economy): 2
+  South China Morning Post (Companies): 2
+  China economy (search - Reuters, FT, Bloomberg): 96
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 23
+  Russia economy (search - Reuters, FT, Bloomberg): 59
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 11
+  Reuters (Markets, via Google News): 0
+  Financial Times (Markets): 6
+  Financial Times (Companies): 13
+  Financial Times (Global Economy): 0
+  BBC (Business): 9
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 9
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 1
+  Investing.com (Commodities): 2
+  Investing.com (Economic Indicators): 0
+  Finnhub (general): 22
+  Finnhub (forex): 0
+  Finnhub (merger): 0
+
+Articles: 310 fetched, 209 after dedupe
+Relevance filter: 95 kept, 114 dropped
+Brief 2026-11-29: 17 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: OPEC+ Agrees in Principle to Keep Crude Production Quotas Unchanged into Q1 2027
+  [5] US     rates_macro: US Black Friday Online Sales Surge 11% to Record $13.1 Billion, Firming Rate Outlook
+  [4] GLOBAL markets: South Korea Considers Doubling Market Stabilization Fund to $15 Billion Following Equity Rout
+  [4] UAE    banking: UAE Enacts Landmark Law Expanding Financial Free Zone Access to Mainland Market
+  [4] US     deals_ipos: Eli Lilly Deploys $34 Billion Obesity Drug Windfall into Diversified Acquisition Push
+  [4] US     banking: United Fidelity Closed by Regulators in Largest US Bank Failure in Two Years
+UAE (1)
+  [3] companies: Abu Dhabi Launches Initiative to Cut Commercial Business Establishment Timelines by Half
+US (2)
+  [3] banking: Wall Street Banks Close in on $400 Million Settlement Over Municipal Bond Bid-Rigging
+  [3] deals_ipos: Generative AI Disruption Causes US Law Firms to Delay Private Equity Transactions
+CHINA (3)
+  [3] oil_energy: China Establishes National Real-Time Trading Platform to Accelerate Green Energy Transition
+  [3] markets: Hong Kong Real Estate Market Diverges as New Residential Sales Clear Amid Steep Tender Discounts
+  [2] companies: AXA and Hurun Report Identifies Hong Kong and Shenzhen as Hubs for Chinese Wealth Succession
+RUSSIA (2)
+  [3] oil_energy: Ukrainian Drone Strikes Hit Novoshakhtinsk Refinery and Pipeline Facilities in Southern Russia
+  [3] oil_energy: Turkey Concludes Long-Term Russian Natural Gas Agreement Through 2029
+GLOBAL (3)
+  [4] rates_macro: S&P Cuts French Sovereign Credit Outlook to Negative as Fiscal Pressures Accumulate
+  [3] rates_macro: State Bank of India Forecasts 50 Bps RBI Rate Hike as Domestic Inflation Reaches 6%
+  [3] companies: Binance Evaluates Security Standards Following $6.3 Billion Breach While Securing Bhutan Approval
