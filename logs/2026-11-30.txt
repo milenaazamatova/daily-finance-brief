@@ -1,0 +1,81 @@
+Daily Finance Brief run 2026-11-30 16:50 Dubai
+
+Sources:
+  The National (Business): 6
+  Gulf News (Business): 25
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 0
+  Zawya (Business, via Google News): 22
+  Zawya (Economy, via Google News): 15
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 0
+  CNBC (Business): 1
+  CNBC (Economy): 2
+  CNBC (Earnings): 0
+  CNBC (Investing): 0
+  WSJ (Markets): 24
+  WSJ (US Business): 23
+  WSJ (Economy): 3
+  New York Times (Business): 5
+  New York Times (Economy): 0
+  New York Times (DealBook): 0
+  South China Morning Post (Business): 15
+  South China Morning Post (China Economy): 6
+  South China Morning Post (Companies): 6
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 54
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 1
+  European Central Bank (Press Releases): 1
+  Bank of England (News): 1
+  Bank of Japan (What's New): 3
+  Reuters (Business, via Google News): 43
+  Reuters (Markets, via Google News): 21
+  Financial Times (Markets): 15
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 8
+  BBC (Business): 15
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 50
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 5
+  Investing.com (Commodities): 8
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 12
+  Finnhub (forex): 1
+  Finnhub (merger): 1
+
+Articles: 647 fetched, 470 after dedupe
+Relevance filter: 353 kept, 117 dropped
+Brief 2026-11-30: 19 stories
+
+TOP STORIES
+  [5] US     deals_ipos: SpaceX and Tesla Close In on Massive $3.4 Trillion Merger
+  [5] GLOBAL oil_energy: OPEC+ Delays 2027 Production and Capacity Decisions Amid Internal Rifts
+  [5] US     rates_macro: Nvidia CEO Jensen Huang Faces Congressional Grilling in Washington
+  [4] CHINA  markets: China State Council Pledges Support to Revive Battered Stock Markets
+  [4] GLOBAL rates_macro: Bank of Japan Signals Strong Probability of December Rate Hike
+  [4] GLOBAL rates_macro: India Economic Growth Prints Strong at 7.9%, Stoking Tightening Risks
+  [4] GLOBAL deals_ipos: Swiss Chemical Giant Clariant Agrees to $4.7 Billion Acquisition of Ashland
+UAE (3)
+  [4] companies: Siemens Energy Secures $1.5 Billion Saudi Power Grid Expansion Contract
+  [3] banking: Dubai Expands Flexible Monthly Rent Options via Emirates NBD Partnership
+  [3] oil_energy: UAE Fuel Prices Plunge for December Following Global Oil Trends
+US (3)
+  [4] earnings: Microchip Technology to Spin Off Data Center Solutions Unit and Raises Guidance
+  [4] deals_ipos: Targa Resources to Acquire Kinetik Holdings in $13.3 Billion Deal
+  [3] rates_macro: US Labor Market Settles into Low-Turnover, Stable Equilibrium
+CHINA (2)
+  [3] oil_energy: Niger Threatens Penalties and Moves to Reclaim Fields from Chinese Oil Partners
+  [3] companies: ASML 2028 Sales Face 10% Risk Under Match Act Legislation, JPMorgan Warns
+RUSSIA (2)
+  [3] banking: Bank of Russia Suspends Digital Currency Operations for Unfriendly Non-Residents
+  [3] oil_energy: Russia Pledges Increased Fuel Imports as Domestic Refining Output Lags
+GLOBAL (2)
+  [3] other: UK Government Pumping Extra £2.2 Billion into Troubled Ajax Programme
+  [3] banking: Kyiv Plans $700 Million Insurance Fund to Remove 'Uninsurable' Tag
