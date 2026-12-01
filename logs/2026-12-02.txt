@@ -1,0 +1,79 @@
+Daily Finance Brief run 2026-12-02 00:18 Dubai
+
+Sources:
+  The National (Business): 11
+  Gulf News (Business): 20
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 27
+  Zawya (Economy, via Google News): 8
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 2
+  CNBC (Business): 4
+  CNBC (Economy): 5
+  CNBC (Earnings): 0
+  CNBC (Investing): 3
+  WSJ (Markets): 27
+  WSJ (US Business): 30
+  WSJ (Economy): 8
+  New York Times (Business): 14
+  New York Times (Economy): 1
+  New York Times (DealBook): 2
+  South China Morning Post (Business): 12
+  South China Morning Post (China Economy): 5
+  South China Morning Post (Companies): 2
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 43
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 4
+  European Central Bank (Press Releases): 1
+  Bank of England (News): 1
+  Bank of Japan (What's New): 3
+  Reuters (Business, via Google News): 100
+  Reuters (Markets, via Google News): 29
+  Financial Times (Markets): 18
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 18
+  BBC (Business): 13
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 50
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 8
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 83
+  Finnhub (forex): 1
+  Finnhub (merger): 10
+
+Articles: 830 fetched, 663 after dedupe
+Relevance filter: 508 kept, 155 dropped
+Brief 2026-12-02: 17 stories
+
+TOP STORIES
+  [5] US     rates_macro: U.S. Treasury Yields Reclaim 5% as Markets Price in Fed Rate Hikes
+  [5] US     companies: Nvidia CEO Jensen Huang Testifies Before U.S. Congress Amid Export and Compliance Scrutiny
+  [4] GLOBAL oil_energy: Oil Prices Jump Nearly 5% as Middle East Supply Disruptions Overshadow Surplus Fears
+  [4] GLOBAL rates_macro: Eurozone Inflation Cools to 3.7% in November, Keeping ECB Rate Hike Expectations Alive
+  [4] GLOBAL companies: Ford to End Vehicle Production in Germany After a Century, Taking $2.2B in Charges
+  [4] GLOBAL deals_ipos: Dangote Refinery Completes Record $2 Billion IPO and Debuts on Nigerian Exchange
+  [4] US     deals_ipos: SpaceX and CoreWeave Pioneer Structured Special Purpose Financing for AI Infrastructure
+UAE (2)
+  [3] deals_ipos: UAE's Ta'ziz and China's Shanghai Huayi Explore Strategic Petrochemical Cooperation
+  [3] banking: Emirates NBD and RBL Branch Merger Faces Four-Month Regulatory Delay
+US (2)
+  [4] rates_macro: U.S. Job Openings Rise to Two-Year High in October While Layoffs Drop
+  [4] banking: Federal Reserve Moves to Finalize Basel Bank Capital Rules by Year-End
+CHINA (2)
+  [4] markets: China Tightens Outbound Investment Rules and Restricts Humanoid Robot Exports
+  [3] markets: Chinese Property Stocks Rally as Investors Anticipate Fresh Stimulus Measures
+RUSSIA (2)
+  [3] rates_macro: Bank of Russia Prepares Financial Stability Review Amid High Borrowing Costs
+  [3] oil_energy: Russian Oil Majors Report Strong Profitability on Global Energy Price Rally
+GLOBAL (2)
+  [4] rates_macro: Global Manufacturing PMI Hits Multi-Year Highs Driven by Robust AI Hardware Demand
+  [3] other: World Economic Forum Appoints Christine Lagarde as New Chairwoman
