@@ -1,0 +1,80 @@
+Daily Finance Brief run 2026-12-03 05:28 Dubai
+
+Sources:
+  The National (Business): 6
+  Gulf News (Business): 12
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 0
+  Zawya (Business, via Google News): 15
+  Zawya (Economy, via Google News): 13
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 3
+  CNBC (Business): 3
+  CNBC (Economy): 3
+  CNBC (Earnings): 3
+  CNBC (Investing): 2
+  WSJ (Markets): 38
+  WSJ (US Business): 42
+  WSJ (Economy): 5
+  New York Times (Business): 29
+  New York Times (Economy): 3
+  New York Times (DealBook): 6
+  South China Morning Post (Business): 15
+  South China Morning Post (China Economy): 7
+  South China Morning Post (Companies): 5
+  China economy (search - Reuters, FT, Bloomberg): 99
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 51
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 2
+  European Central Bank (Press Releases): 5
+  Bank of England (News): 0
+  Bank of Japan (What's New): 3
+  Reuters (Business, via Google News): 97
+  Reuters (Markets, via Google News): 13
+  Financial Times (Markets): 12
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 5
+  BBC (Business): 19
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 50
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 5
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 54
+  Finnhub (forex): 1
+  Finnhub (merger): 9
+
+Articles: 801 fetched, 631 after dedupe
+Relevance filter: 515 kept, 116 dropped
+Brief 2026-12-03: 18 stories
+
+TOP STORIES
+  [5] US     companies: Nvidia CEO Jensen Huang Faces Intense Congressional Grilling and Admits Chip Smuggling to China
+  [5] GLOBAL markets: Legendary Investor and Berkshire Hathaway Chief Warren Buffett Dies at 96
+  [5] US     rates_macro: US Dollar Surges to 21-Month High as Hawkish Fed Rate-Hike Bets Escalate
+  [4] GLOBAL oil_energy: Oil Extends Multi-Day Rally as Strait of Hormuz Attacks and Supply Risks Mount
+  [4] GLOBAL deals_ipos: Gold Fields Sweetens Takeover Offer for Northern Star Resources to $25.23 Billion
+  [4] US     earnings: Salesforce Shares Plunge 10% Following Disappointing Revenue Guidance and Macro Headwinds
+UAE (3)
+  [4] banking: US Treasury Moves to Block UAE Branches of Pakistan's United Bank Limited Over Iran Links
+  [3] companies: UAE Corporate Technology Spending Set to Remain Firm in 2027 Beyond AI Hype
+  [3] deals_ipos: Abu Dhabi Attracts Strong Developer Bids for Government Land Investment Opportunities
+US (3)
+  [4] rates_macro: US Private Payrolls Rise by 76,000 in November, Signaling Labor Market Resilience
+  [3] earnings: American Eagle Shares Slide 10% After Third-Quarter Results and Guidance Disappoint
+  [3] companies: Cleveland-Cliffs CFO Celso Goncalves to Succeed Father as CEO
+CHINA (3)
+  [4] companies: Chinese Tech Giants Shift Nvidia Budgets to Domestic Chips Amid US Export Curbs
+  [3] markets: Hong Kong Property Sales Edge Up Slightly, but Rate-Hike Fears Loom
+  [3] companies: Chinese EV Makers BYD and Geely Show Resilience as Wider Domestic Market Slows
+RUSSIA (3)
+  [4] oil_energy: Russian Gasoline Prices Jump Most in Three Months Following Refinery Drone Attacks
+  [3] oil_energy: Putin Launches New Arctic Platinum Group Metals Project Following Sanction Delays
+  [3] rates_macro: Pakistan and Russia Agree to Deepen Bilateral Economic and Trade Ties
+GLOBAL (0)
