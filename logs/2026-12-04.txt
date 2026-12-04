@@ -1,0 +1,80 @@
+Daily Finance Brief run 2026-12-04 07:49 Dubai
+
+Sources:
+  The National (Business): 6
+  Gulf News (Business): 13
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 17
+  Zawya (Economy, via Google News): 12
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 5
+  CNBC (Business): 5
+  CNBC (Economy): 2
+  CNBC (Earnings): 2
+  CNBC (Investing): 2
+  WSJ (Markets): 35
+  WSJ (US Business): 45
+  WSJ (Economy): 5
+  New York Times (Business): 23
+  New York Times (Economy): 4
+  New York Times (DealBook): 1
+  South China Morning Post (Business): 14
+  South China Morning Post (China Economy): 6
+  South China Morning Post (Companies): 2
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 48
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 1
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 100
+  Reuters (Markets, via Google News): 13
+  Financial Times (Markets): 14
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 9
+  BBC (Business): 17
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 50
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 3
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 36
+  Finnhub (forex): 1
+  Finnhub (merger): 13
+
+Articles: 770 fetched, 629 after dedupe
+Relevance filter: 454 kept, 175 dropped
+Brief 2026-12-04: 18 stories
+
+TOP STORIES
+  [5] GLOBAL markets: Global Cryptocurrency Market Plunges as AI Encryption Warnings Trigger Security Panic
+  [5] US     rates_macro: US Dollar Reaches Multi-Month Highs Driven by Strong Labor Data and Hawkish Fed Expectations
+  [4] GLOBAL oil_energy: Global Crude Oil Prices Stabilize as Rising US Inventories Counter Middle East Supply Risks
+  [4] US     companies: Nvidia CEO Testifies Before US Lawmakers Over Tech Export Controls and National Security
+  [4] GLOBAL markets: South Korean Stocks Enter Bull Market Led by Semiconductor Heavyweights Rally
+  [4] GLOBAL deals_ipos: Apollo and CPPIB Partner in $9.8 Billion Deal to Acquire Power Producer Capital Power
+UAE (2)
+  [3] banking: UAE Central Bank Identifies Anti-Money Laundering Violations at United Bank Limited Branches
+  [2] companies: Nestlé Commits AED 50 Million Expansion Investment for Dubai Chocolate Manufacturing Facility
+US (2)
+  [4] deals_ipos: Hershey Agrees to Acquire Protein Bar Maker Built Brands for $2.8 Billion
+  [3] earnings: Salesforce Shares Plummet as Weak Quarterly Guidance Overshadows Revenue Beat
+CHINA (3)
+  [3] companies: China Establishes State-Owned Enterprise focused on Specialty Chemicals for Technology Sector
+  [3] rates_macro: People's Bank of China Pledges Supportive Monetary Policy While Assessing AI Economic Impact
+  [3] markets: Hong Kong Stock Exchange Proposes Extending Trading Day to 15.5 Hours
+RUSSIA (3)
+  [4] oil_energy: Ukrainian Drone Strikes Cause Severe Domestic Gasoline Shortages and Output Drop in Russia
+  [3] rates_macro: Russian Services Sector PMI Contracts in November Amid High Inflation and Costs
+  [3] markets: Harsh Baltic Winter Conditions Threaten to Cut Russian Grain Exports by 25%
+GLOBAL (2)
+  [4] rates_macro: US and Japanese Finance Officials Discuss Currency Stability as Yen Weakness Persists
+  [3] rates_macro: Indian Sovereign Bonds Steady Ahead of Reserve Bank Policy Decision
