@@ -1,0 +1,76 @@
+Daily Finance Brief run 2026-12-06 15:17 Dubai
+
+Sources:
+  The National (Business): 4
+  Gulf News (Business): 10
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 2
+  Zawya (Business, via Google News): 0
+  Zawya (Economy, via Google News): 0
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 1
+  CNBC (Business): 0
+  CNBC (Economy): 1
+  CNBC (Earnings): 0
+  CNBC (Investing): 0
+  WSJ (Markets): 8
+  WSJ (US Business): 5
+  WSJ (Economy): 0
+  New York Times (Business): 13
+  New York Times (Economy): 0
+  New York Times (DealBook): 1
+  South China Morning Post (Business): 3
+  South China Morning Post (China Economy): 4
+  South China Morning Post (Companies): 1
+  China economy (search - Reuters, FT, Bloomberg): 95
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 6
+  Russia economy (search - Reuters, FT, Bloomberg): 61
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 11
+  Reuters (Markets, via Google News): 0
+  Financial Times (Markets): 8
+  Financial Times (Companies): 19
+  Financial Times (Global Economy): 2
+  BBC (Business): 7
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 7
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 1
+  Investing.com (Commodities): 0
+  Investing.com (Economic Indicators): 0
+  Finnhub (general): 14
+  Finnhub (forex): 0
+  Finnhub (merger): 1
+
+Articles: 305 fetched, 196 after dedupe
+Relevance filter: 122 kept, 74 dropped
+Brief 2026-12-06: 14 stories
+
+TOP STORIES
+  [5] GLOBAL rates_macro: Bank of Japan Signals Benchmark Rate Hike to 1.5%
+  [5] GLOBAL markets: Bitcoin Plunges Below $42,000 Amid AI Quantum Encryption Scrutiny
+  [5] US     rates_macro: US Dollar Surges as Federal Reserve Rate Expectations Shift
+  [4] US     markets: NYSE and Nasdaq Roll Out 23-Hour Round-the-Clock Trading
+  [4] US     companies: Nvidia Scrutinized Over Accounting Practices and Executive Testimony
+  [4] GLOBAL companies: Mercedes Agrees to German Labour Deal to Counter Chinese EV Expansion
+UAE (2)
+  [3] companies: BCG Ties Dubai Staff Promotions to Saudi Relocation
+  [3] banking: ADGM Proposes Enhanced Employee Compensation for Assertion of Workplace Rights
+US (2)
+  [3] oil_energy: Trump Signs Federal Energy Permitting Reform to Accelerate Pipeline Infrastructure
+  [3] banking: Apollo Global Management Settles Founder Tax Lawsuit for $58 Million
+CHINA (2)
+  [4] markets: Chinese Fund Managers Pivot Capital Beyond Tech Sector Following AI Selloff
+  [3] companies: Chinese Cities and Firms Export AI Data Center Capacity Overseas
+RUSSIA (0)
+GLOBAL (2)
+  [3] companies: Attack on Barrick Gold Mining Project in Pakistan Kills Eight
+  [3] rates_macro: Reserve Bank of India Rate Hike Expectations Rise Amid Inflationary Pressures
