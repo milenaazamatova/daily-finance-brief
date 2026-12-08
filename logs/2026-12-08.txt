@@ -1,0 +1,82 @@
+Daily Finance Brief run 2026-12-08 17:53 Dubai
+
+Sources:
+  The National (Business): 18
+  Gulf News (Business): 26
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): FAILED HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:arabianbusiness.com/business+when:1d&hl=en-AE&gl=AE&ceid=AE:en
+  Zawya (Business, via Google News): 21
+  Zawya (Economy, via Google News): 9
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 2
+  CNBC (Business): 1
+  CNBC (Economy): 2
+  CNBC (Earnings): 0
+  CNBC (Investing): 1
+  WSJ (Markets): 29
+  WSJ (US Business): 36
+  WSJ (Economy): 8
+  New York Times (Business): 23
+  New York Times (Economy): 7
+  New York Times (DealBook): 5
+  South China Morning Post (Business): 16
+  South China Morning Post (China Economy): 9
+  South China Morning Post (Companies): 5
+  China economy (search - Reuters, FT, Bloomberg): 99
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 44
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 2
+  European Central Bank (Press Releases): 1
+  Bank of England (News): 0
+  Bank of Japan (What's New): 2
+  Reuters (Business, via Google News): 100
+  Reuters (Markets, via Google News): 16
+  Financial Times (Markets): 19
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 12
+  BBC (Business): 16
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 29
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 7
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 76
+  Finnhub (forex): 1
+  Finnhub (merger): 7
+
+Articles: 815 fetched, 629 after dedupe
+Relevance filter: 477 kept, 152 dropped
+Brief 2026-12-08: 20 stories
+
+TOP STORIES
+  [5] US     deals_ipos: Tesla and SpaceX Call Off $3.6 Trillion Mega-Merger Over Valuation Deadlock
+  [5] CHINA  rates_macro: China’s Exports Surge Over 30% in November, Driving Trade Surplus Toward Record $1.2 Trillion
+  [5] US     rates_macro: Federal Reserve Expected to Hike Interest Rates by 25 Basis Points Amid Persistent Inflation
+  [5] GLOBAL oil_energy: Strait of Hormuz Tanker Attacks Drive Energy Volatility as IATA Warns Airline Profits Will Plunge
+  [5] US     companies: Nvidia Shares Wobble Following Delayed Financial Filing and Congressional Scrutiny
+  [4] UAE    deals_ipos: Flydubai Secures $24 Billion Order for 150 Airbus A321neo Aircraft
+  [4] GLOBAL deals_ipos: Northern Star Resources Rejects Sweetened $25.9 Billion Takeover Bid From Gold Fields
+UAE (3)
+  [3] markets: Aldar Capital Secures $400 Million in Initial Commitments for Debut Real Estate Fund
+  [3] banking: First Abu Dhabi Bank Pledges $100 Million to Global Climate Fund Alterra
+  [3] markets: Abu Dhabi Unveils AlMarkaz ADGM Megaproject as Financial Center Headcount Exceeds 50,000
+US (3)
+  [4] deals_ipos: Verizon Agrees to $8 Billion Broadband and Infrastructure Acquisitions
+  [3] rates_macro: US October Trade Deficit Widens as AI Hardware Imports Reach Record Levels
+  [3] banking: Indiana Bank Collapses Under Pressure from Commercial Apartment Loan Default Losses
+CHINA (2)
+  [3] deals_ipos: China Resources Land Plans $3 Billion Rights Issue to Support Property Investments
+  [3] deals_ipos: Hefei Kuxin Microelectronics Shares Double in Strong Hong Kong Market Debut
+RUSSIA (2)
+  [3] banking: Russia Approves Sale of ING Financial Subsidiary to Local Enterprise
+  [3] oil_energy: Russian Gasoline Quotas Imposed as Refinery Drone Strikes Shift Oil to Seaborne Exports
+GLOBAL (3)
+  [4] rates_macro: German Factory Output Contracts 2.8% Driven by Automotive Industry Slump
+  [4] earnings: Trafigura Reports Record Profits as Energy Market Volatility Drives 213% Earnings Jump
+  [3] rates_macro: Reserve Bank of Australia Holds Benchmark Interest Rate Steady Amid Sluggish Business Activity
