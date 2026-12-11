@@ -1,0 +1,83 @@
+Daily Finance Brief run 2026-12-11 22:57 Dubai
+
+Sources:
+  The National (Business): 10
+  Gulf News (Business): 27
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 13
+  Zawya (Economy, via Google News): 9
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 3
+  CNBC (Business): 7
+  CNBC (Economy): 3
+  CNBC (Earnings): 1
+  CNBC (Investing): 0
+  WSJ (Markets): 26
+  WSJ (US Business): 35
+  WSJ (Economy): 7
+  New York Times (Business): 24
+  New York Times (Economy): 1
+  New York Times (DealBook): 4
+  South China Morning Post (Business): 18
+  South China Morning Post (China Economy): 9
+  South China Morning Post (Companies): 7
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 66
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 1
+  Bank of Japan (What's New): 1
+  Reuters (Business, via Google News): 84
+  Reuters (Markets, via Google News): 20
+  Financial Times (Markets): 17
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 11
+  BBC (Business): 15
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 31
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 8
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 57
+  Finnhub (forex): 1
+  Finnhub (merger): 9
+
+Articles: 791 fetched, 620 after dedupe
+Relevance filter: 436 kept, 184 dropped
+Brief 2026-12-11: 21 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: Crude Oil Tumbles Below $85 as Mideast Geopolitical Risk Premium Unwinds
+  [5] US     rates_macro: Hawkish Fed Outlook and Sticky 3.7% Inflation Trigger Asset Selloff and Lift US Dollar
+  [5] US     markets: Cracks Emerge in AI Debt Ecosystem as Nscale Halts Buildout and Texas Rejects Sites
+  [4] GLOBAL oil_energy: IEA Cuts 2027 Projected Oil Surplus by 1.3M Bpd Amid Escalating Supply Constraints
+  [4] CHINA  rates_macro: China Central Economic Work Conference Elevates Domestic Demand and AI Job Disruption
+  [4] CHINA  deals_ipos: Chinese AI Pioneer DeepSeek Targets $250B Valuation for Early 2027 Shanghai IPO
+UAE (3)
+  [3] deals_ipos: ADIA Injects Sovereign Capital Across Chinese Quantitative Hedge Funds
+  [3] rates_macro: UAE Enacts Federal Decree-Law Amending Tax Procedures to Expedite Audits and Settlements
+  [3] banking: Asset Tokenization Takes Center Stage at Abu Dhabi Finance Week Amid Crypto Turmoil
+US (3)
+  [4] rates_macro: US Senate Advances Stopgap Spending Bill to Avert Federal Government Shutdown
+  [3] deals_ipos: Fintech Firm Plaid Readies Long-Awaited 2027 IPO Eyeing $15 Billion Valuation
+  [3] banking: US Regulators Move to Scale Back Systemic Risk Designations for Non-Bank Financial Firms
+CHINA (3)
+  [4] markets: China Vanke Seeks Second Debt Extension as Developer Funding Squeeze Persists
+  [3] markets: HKEX Consults on Merging GEM with Main Board to Revitalize Hong Kong Capital Markets
+  [3] rates_macro: US and China Signal Extension of Trade Truce as Beijing Resumes US Sorghum Buys
+RUSSIA (3)
+  [4] oil_energy: Lukoil Agrees Sale of Iraq's West Qurna 2 Stake to Chevron with Blocked Proceeds
+  [4] oil_energy: Ukrainian Drone Strikes Push Russian Refining Output to Post-Soviet Lows
+  [3] rates_macro: Russia Cancels Remaining 2026 OFZ Auctions After $18B Floater Sale Shifts Rate Risk to Budget
+GLOBAL (3)
+  [4] rates_macro: Bank of England Poised to Hike Rates to 4.25% Despite Stagnant October UK GDP
+  [4] banking: UniCredit Surpasses 50% Voting Stake in Commerzbank in Cross-Border Takeover Bid
+  [3] banking: Swiss Parliament Postpones Decision on Tighter UBS Capital Requirements to 2027
