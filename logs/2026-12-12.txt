@@ -1,0 +1,81 @@
+Daily Finance Brief run 2026-12-12 21:39 Dubai
+
+Sources:
+  The National (Business): 3
+  Gulf News (Business): 5
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 2
+  Zawya (Business, via Google News): 0
+  Zawya (Economy, via Google News): 0
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 1
+  CNBC (Finance): 2
+  CNBC (Business): 5
+  CNBC (Economy): 1
+  CNBC (Earnings): 0
+  CNBC (Investing): 1
+  WSJ (Markets): 12
+  WSJ (US Business): 19
+  WSJ (Economy): 2
+  New York Times (Business): 19
+  New York Times (Economy): 1
+  New York Times (DealBook): 3
+  South China Morning Post (Business): 3
+  South China Morning Post (China Economy): 2
+  South China Morning Post (Companies): 0
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 66
+  Russia economy (search - Reuters, FT, Bloomberg): 73
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 39
+  Reuters (Markets, via Google News): 4
+  Financial Times (Markets): 13
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 2
+  BBC (Business): 6
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 15
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 0
+  Investing.com (Commodities): 8
+  Investing.com (Economic Indicators): 0
+  Finnhub (general): 32
+  Finnhub (forex): 1
+  Finnhub (merger): 4
+
+Articles: 490 fetched, 365 after dedupe
+Relevance filter: 234 kept, 131 dropped
+Brief 2026-12-12: 19 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: Global Oil Prices Drop 6-7% as Middle East Tensions Ease and Supply Concerns Rise
+  [5] US     rates_macro: Federal Reserve Officials Signal Hawkish Stance as Inflation Persistence Raises 2027 Rate Hike Risk
+  [4] UAE    oil_energy: Iran Expands Maritime Strikes Beyond Hormuz to UAE Offshore Anchorage in Fujairah
+  [4] US     companies: Nvidia Shifts Strategy to GPU Rental Model, Introducing Residual Hardware Risk
+  [4] US     deals_ipos: Netflix Secures Exclusive $3.5 Billion US Streaming Rights for 2030 and 2034 FIFA World Cups
+  [4] US     rates_macro: US Senate Approves Stopgap Funding Bill to Prevent Federal Government Shutdown
+UAE (2)
+  [3] companies: Gold Reserve Files $1.2 Billion Texas Lawsuit Against International Holding Company Subsidiaries
+  [2] markets: UAE Gold Retailers Re-Evaluate Pricing Strategies as Bullion Rebounds from Weekly Lows
+US (2)
+  [4] banking: Prolonged Principal Financial Cyber Outage Locks 401(k) Access, Disrupting Corporate Clients
+  [3] markets: Anthropic Selected for Nasdaq-100 Index Inclusion in Annual Rebalance as CoreWeave Exits
+CHINA (3)
+  [4] companies: China Summons US Automakers Following Proposed US Ban on Chinese Connected Vehicles
+  [4] markets: Beijing Directs State-Owned Enterprises to Stabilize Distressed Property Market
+  [3] markets: Brazil Raises $674 Million via Debut Panda Bond Offering in Chinese Market
+RUSSIA (3)
+  [4] oil_energy: Russia's Oil Revenues Fall 22% in November as Urals Crude Benchmark Drops to $65
+  [3] banking: BNY Moves to Liquidate Russian Depositary Receipts as Secondary Market Trades Deeply Discounted
+  [3] rates_macro: EU Envoys Reach Consensus on Three-Year Extension of Economic Sanctions Against Russia
+GLOBAL (3)
+  [4] rates_macro: IMF Approves $2.3 Billion Funding Access for Egypt Following Economic Reviews
+  [3] deals_ipos: Lego Founding Family Agrees Buyout of Legoland Operator Merlin Entertainments
+  [3] markets: European Equity Benchmarks Hit Two-Week Lows on Hawkish Policy and Energy Declines
