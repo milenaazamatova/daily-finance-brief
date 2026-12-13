@@ -1,0 +1,82 @@
+Daily Finance Brief run 2026-12-13 20:57 Dubai
+
+Sources:
+  The National (Business): 3
+  Gulf News (Business): 4
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 0
+  Zawya (Business, via Google News): 1
+  Zawya (Economy, via Google News): 0
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 1
+  CNBC (Business): 1
+  CNBC (Economy): 0
+  CNBC (Earnings): 0
+  CNBC (Investing): 0
+  WSJ (Markets): 6
+  WSJ (US Business): 8
+  WSJ (Economy): 0
+  New York Times (Business): 8
+  New York Times (Economy): 0
+  New York Times (DealBook): 1
+  South China Morning Post (Business): 4
+  South China Morning Post (China Economy): 3
+  South China Morning Post (Companies): 3
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 39
+  Russia economy (search - Reuters, FT, Bloomberg): 30
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 14
+  Reuters (Markets, via Google News): 0
+  Financial Times (Markets): 3
+  Financial Times (Companies): 13
+  Financial Times (Global Economy): 8
+  BBC (Business): 7
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 7
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 3
+  Investing.com (Commodities): 5
+  Investing.com (Economic Indicators): 0
+  Finnhub (general): 21
+  Finnhub (forex): 0
+  Finnhub (merger): 2
+
+Articles: 315 fetched, 229 after dedupe
+Relevance filter: 135 kept, 94 dropped
+Brief 2026-12-13: 20 stories
+
+TOP STORIES
+  [5] GLOBAL rates_macro: G7 Central Banks Prepare Coordinated Rate Hikes in Late 2026 Monetary Finale
+  [5] GLOBAL oil_energy: Strait of Hormuz Tanker Incidents Trigger Regional Shipping and Oil Market Disruptions
+  [4] US     oil_energy: ExxonMobil Backs $45bn Global LNG Expansion Across Mozambique and Papua New Guinea
+  [4] GLOBAL deals_ipos: AstraZeneca Nears $10bn Takeover of Obesity and Rare Disease Drugmaker Rhythm
+  [4] US     markets: Equity Markets Shift Toward Value Stalwarts as AI Growth Premiums Come Under Pressure
+  [4] GLOBAL rates_macro: Canada and India Clinch Comprehensive Trade Deal Slashing 95% of Bilateral Tariffs
+UAE (2)
+  [4] rates_macro: Dubai Enacts Record Dh403.5bn Budget for 2027-2029 to Accelerate Economic Expansion
+  [3] markets: India-UAE Bilateral Tech Trade Accelerates as Electronics Exports Surpass $5.2bn
+US (3)
+  [4] rates_macro: United States and Vietnam Finalize Trade Deal Scrapping Industrial Tariffs at G20
+  [3] companies: PepsiCo Board Weighs Replacement of CEO Ramon Laguarta Amid Performance Pressures
+  [3] companies: Carl Icahn Fights to Avert Debt Default as Flagship Empire Confronts May Bond Maturity
+CHINA (3)
+  [4] companies: Beijing Summons US Automakers over American Legislative Ban on Connected Vehicle Tech
+  [3] companies: Chinese Automakers Expand Financing Incentives to Evade Regulatory Anti-Discounting Scrutiny
+  [3] rates_macro: China Establishes Fiscal Priorities to Liquidate Overdue Corporate and Municipal Debts
+RUSSIA (3)
+  [4] companies: Russian Real Estate Giant Samolet Restructures $1.3bn Debt for up to 15 Years
+  [4] banking: Sanctions-Evasion Scheme Laundered $10bn via Tether Stablecoin, FT Report Reveals
+  [3] deals_ipos: Russian Meat Producer Cherkizovo Closes Strategic Acquisition of Ostankino
+GLOBAL (3)
+  [4] deals_ipos: Kingdom Holding Inks $3.8bn Deal to Acquire 17% Riyad Bank Stake from Saudi PIF
+  [4] oil_energy: European Power Turmoil Deepens Fears of Severe Winter Heating and Energy Crisis
+  [3] markets: SK Hynix Leveraged ETF Collapse Sparks Sweeping Regulatory Scrutiny Across Asia
