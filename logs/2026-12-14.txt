@@ -1,0 +1,83 @@
+Daily Finance Brief run 2026-12-14 22:22 Dubai
+
+Sources:
+  The National (Business): 8
+  Gulf News (Business): 29
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 13
+  Zawya (Economy, via Google News): 7
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 2
+  CNBC (Business): 3
+  CNBC (Economy): 3
+  CNBC (Earnings): 1
+  CNBC (Investing): 0
+  WSJ (Markets): 25
+  WSJ (US Business): 20
+  WSJ (Economy): 5
+  New York Times (Business): 17
+  New York Times (Economy): 0
+  New York Times (DealBook): 4
+  South China Morning Post (Business): 13
+  South China Morning Post (China Economy): 8
+  South China Morning Post (Companies): 5
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 95
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 2
+  Bank of England (News): 0
+  Bank of Japan (What's New): 3
+  Reuters (Business, via Google News): 65
+  Reuters (Markets, via Google News): 17
+  Financial Times (Markets): 16
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 11
+  BBC (Business): 14
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 29
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 2
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 53
+  Finnhub (forex): 1
+  Finnhub (merger): 10
+
+Articles: 747 fetched, 587 after dedupe
+Relevance filter: 409 kept, 178 dropped
+Brief 2026-12-14: 21 stories
+
+TOP STORIES
+  [5] GLOBAL rates_macro: G7 Central Banks Prepare for Synchronized Rate Hikes as Hawkish Policy Tightens Global Liquidity
+  [5] GLOBAL oil_energy: Strait of Hormuz Tanker Incidents and Saudi Supply Cuts Trigger Oil Volatility
+  [5] CHINA  rates_macro: Trump-Xi G20 Dialogue Focuses on Trade Imbalances, Tariffs, and Critical Mineral Controls
+  [4] US     banking: Chip-Backed Artificial Intelligence Debt Crosses $200 Billion Amid Growing Collateral Scrutiny
+  [4] US     markets: Wall Street Reverses Gains as Fed Tightening Fears and AI Capital Fatigue Weigh on Equities
+  [4] GLOBAL deals_ipos: BP Concludes 60-Year North Sea Era with $3.6 Billion Asset Divestment to Serica Energy
+UAE (3)
+  [4] companies: Aldar Properties Unveils Dh30 Billion Dubai Masterplan Project 'The Grounds'
+  [3] deals_ipos: Al Ghurair Group Launches Dh748 Million Bid to Acquire Minority Stake in National Cement Company
+  [3] deals_ipos: e& Expands Regional Telecom Footprint with 25% Equity Acquisition in Iraqi Provider iQ
+US (3)
+  [4] companies: Stellantis Halts Production Across Nine North American Plants to Combat Dealership Inventory Glut
+  [4] deals_ipos: Baker Hughes Agrees to Sell Subsea Division to Expro in $3.5 Billion Energy Services Deal
+  [3] companies: Boeing 777X Program Suffers Fresh Testing Setback with GE9X Engine Fix
+CHINA (3)
+  [4] rates_macro: China Pledges Expanded 2027 Fiscal Stimulus and Overhauls Consumption Taxes to Spur Demand
+  [3] banking: China Backs Stock Market via 'National Team' Buying as New Bank Loans Beat Forecasts
+  [3] companies: H3C Halves Nvidia AI Purchase Credit Guarantees Amid US Trade and Sanctions Uncertainty
+RUSSIA (3)
+  [3] oil_energy: Russian Crude Oil Output Resumes Downward Trend in November, OPEC Report Discloses
+  [3] companies: Norilsk Nickel Forecasts Global Palladium Deficit by 2027 as Mining Output Contracts
+  [3] other: EU Agrees on 22nd Sanctions Package Targeting Russian Satellite Communications and Defense Tech
+GLOBAL (3)
+  [4] banking: Global Financial Regulators Step Up Oversight of Hedge Fund Leverage in Government Bond Markets
+  [4] deals_ipos: Rio Tinto Raises $7 Billion via Divestments to Accelerate $4 Billion Copper Expansion
+  [4] rates_macro: Japan's Tankan Business Sentiment Hits 35-Year Peak, Reinforcing Case for BOJ Policy Tightening
