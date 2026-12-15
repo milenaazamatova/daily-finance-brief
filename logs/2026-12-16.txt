@@ -1,0 +1,83 @@
+Daily Finance Brief run 2026-12-16 02:32 Dubai
+
+Sources:
+  The National (Business): 7
+  Gulf News (Business): 35
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 0
+  Zawya (Business, via Google News): 16
+  Zawya (Economy, via Google News): 3
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 1
+  CNBC (Finance): 4
+  CNBC (Business): 4
+  CNBC (Economy): 3
+  CNBC (Earnings): 2
+  CNBC (Investing): 2
+  WSJ (Markets): 28
+  WSJ (US Business): 32
+  WSJ (Economy): 8
+  New York Times (Business): 21
+  New York Times (Economy): 0
+  New York Times (DealBook): 5
+  South China Morning Post (Business): 11
+  South China Morning Post (China Economy): 10
+  South China Morning Post (Companies): 2
+  China economy (search - Reuters, FT, Bloomberg): 99
+  The Bell: 2
+  bne IntelliNews (Russia, via Google News): 90
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 2
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 1
+  Reuters (Business, via Google News): 95
+  Reuters (Markets, via Google News): 19
+  Financial Times (Markets): 18
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 11
+  BBC (Business): 18
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 32
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 5
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 37
+  Finnhub (forex): 1
+  Finnhub (merger): 8
+
+Articles: 797 fetched, 655 after dedupe
+Relevance filter: 448 kept, 207 dropped
+Brief 2026-12-16: 21 stories
+
+TOP STORIES
+  [5] US     rates_macro: Federal Reserve Signals Further 2027 Rate Tightening as Persistent Inflation Pressures Global Markets
+  [5] GLOBAL oil_energy: Oil Drops to Four-Month Low as 2027 Surplus Forecasts Outweigh Strait of Hormuz Tanker Incidents
+  [4] GLOBAL rates_macro: US and India Finalize Landmark $500 Billion Bilateral Trade Accord at Miami G20 Summit
+  [4] CHINA  rates_macro: China Economic Momentum Slows in November as Deflation Bets Drive 10-Year Yields to 1.5%
+  [4] GLOBAL deals_ipos: AstraZeneca Clinches $11.2 Billion Takeover of Rare Disease Specialist Rhythm Pharmaceuticals
+  [4] US     earnings: Oracle Surges on Cloud Demand and Nvidia Financing but Tech Jitters Restrain Broader Market
+UAE (3)
+  [3] banking: SHUAA Capital Explores Blockchain-Based Investment Products to Expand UAE Asset Offerings
+  [3] markets: Equinox Residences Achieves Dh1 Billion Sellout Amid Robust Abu Dhabi Luxury Housing Demand
+  [3] deals_ipos: UAE Tech Firm CNTXT AI Enters $500 Million Digital Expansion Agreement in Jordan
+US (3)
+  [4] banking: US Bank Stocks Plunge 22% From Peak Over High Borrowing Costs and Cyber Pressures
+  [3] earnings: Pfizer Warns of Lower 2027 Earnings on Imminent $5 Billion Patent Expiration Impact
+  [3] earnings: UnitedHealth Delivers Mixed 2027 Outlook and Wins Dismissal of Federal Fraud Lawsuit
+CHINA (3)
+  [4] rates_macro: US and China Negotiate Trade Truce Extension and Potential Energy Swap at Miami G20
+  [3] markets: China Investment Corporation Posts 23% Net Profit Jump on Resilient Overseas Portfolios
+  [3] rates_macro: China Overhauls Luxury Consumption Taxes to Bolster Indebted Local Governments
+RUSSIA (3)
+  [3] rates_macro: Russian Urban Home Sales Fall Over 50% in November Following Mortgage Subsidy Cutbacks
+  [3] markets: Norilsk Nickel Projects Global Palladium Market Supply Deficit to Double in 2027
+  [3] oil_energy: Russia-India Bilateral Trade Grows 26% to $61.2 Billion Led by Energy Deliveries
+GLOBAL (3)
+  [4] banking: UK Financial Conduct Authority Drops £9.1 Billion Car Finance Redress Framework
+  [4] oil_energy: BP Overhauls Strategy to Scale Back Oil Production and Target Buybacks on Debt Milestones
+  [3] rates_macro: Reserve Bank of Australia Divests Half of Official Gold Reserves in $4.65 Billion Realignment
