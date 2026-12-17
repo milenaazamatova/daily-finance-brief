@@ -1,0 +1,82 @@
+Daily Finance Brief run 2026-12-17 13:10 Dubai
+
+Sources:
+  The National (Business): 9
+  Gulf News (Business): 22
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 17
+  Zawya (Economy, via Google News): 5
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 1
+  CNBC (Finance): 4
+  CNBC (Business): 8
+  CNBC (Economy): 3
+  CNBC (Earnings): 2
+  CNBC (Investing): 1
+  WSJ (Markets): 29
+  WSJ (US Business): 38
+  WSJ (Economy): 10
+  New York Times (Business): 23
+  New York Times (Economy): 1
+  New York Times (DealBook): 4
+  South China Morning Post (Business): 10
+  South China Morning Post (China Economy): 6
+  South China Morning Post (Companies): 5
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 94
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 1
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 2
+  Bank of Japan (What's New): 2
+  Reuters (Business, via Google News): 100
+  Reuters (Markets, via Google News): 23
+  Financial Times (Markets): 21
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 11
+  BBC (Business): 22
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 37
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 6
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 79
+  Finnhub (forex): 1
+  Finnhub (merger): 8
+
+Articles: 872 fetched, 699 after dedupe
+Relevance filter: 482 kept, 217 dropped
+Brief 2026-12-17: 20 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: Middle East Tanker Drone Attacks Spark Oil Surge Past $88 a Barrel
+  [5] GLOBAL rates_macro: Central Bank Tightening Pressures Mount as Dollar Touches 21-Month Peak Ahead of ECB and BoE Decisions
+  [5] US     banking: US and UK Banks Positioned for $2.2 Trillion Balance Sheet Windfall from Regulatory Easing
+  [4] GLOBAL deals_ipos: Imperial Brands Rejects Altria and Japan Tobacco's Sweetened $37 Billion Cash Takeover Approach
+  [4] US     companies: Anthropic Structures $17 Billion Debt Financing to Fund Mega Purchases of Nvidia AI Chips
+  [4] GLOBAL rates_macro: India and European Union Finalize Landmark Bilateral Free Trade Agreement
+UAE (3)
+  [4] oil_energy: Abu Dhabi Introduces Comprehensive Petroleum and Gas Regulatory Framework Commencing January 1
+  [3] deals_ipos: Tecom Group Commits AED 1 Billion to Major Expansion of Dubai Science Park
+  [3] banking: Abu Dhabi Integrates Instant Commercial Bank Account Opening for Businesses via TAMM
+US (3)
+  [4] companies: Patrick Drahi Relinquishes Control of Optimum Communications in $25 Billion Restructuring
+  [4] companies: Google Agrees to Landmark $1 Billion FTC Settlement Over AI Features in Educational Tools
+  [3] companies: US Senate Passes Legislation Banning Chinese Connected Vehicles Through at Least 2042
+CHINA (3)
+  [4] banking: HSBC Books $8.5 Billion Equity Reduction in Accounting Shift on Bank of Communications Holding
+  [4] rates_macro: Beijing Confirms Extension of US-China Bilateral Trade Truce Following Miami Discussions
+  [3] rates_macro: People's Bank of China Fixes Yuan Stronger Than Market Estimates for First Time Since March
+RUSSIA (3)
+  [4] rates_macro: Yields on Benchmark Russian Ten-Year OFZ Government Bonds Hit Record 17.5%
+  [3] rates_macro: Putin Endorses Central Bank Chief Elvira Nabiullina to Extend Term Past 2027
+  [3] deals_ipos: Russia Delays Mandatory Sale Deadline for ExxonMobil's Sakhalin-1 Stake to 2028
+GLOBAL (2)
+  [4] oil_energy: Santos and Partners Approve $13.85 Billion Final Investment Decision on Papua LNG Project
+  [3] banking: Barclays Expands Corporate Broking via Acquisition of Investec Equity and Brokerage Arm
