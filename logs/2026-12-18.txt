@@ -1,0 +1,83 @@
+Daily Finance Brief run 2026-12-18 13:04 Dubai
+
+Sources:
+  The National (Business): 7
+  Gulf News (Business): 25
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 4
+  Zawya (Business, via Google News): 12
+  Zawya (Economy, via Google News): 5
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 1
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 3
+  CNBC (Business): 9
+  CNBC (Economy): 2
+  CNBC (Earnings): 3
+  CNBC (Investing): 0
+  WSJ (Markets): 29
+  WSJ (US Business): 42
+  WSJ (Economy): 10
+  New York Times (Business): 26
+  New York Times (Economy): 3
+  New York Times (DealBook): 7
+  South China Morning Post (Business): 12
+  South China Morning Post (China Economy): 9
+  South China Morning Post (Companies): 7
+  China economy (search - Reuters, FT, Bloomberg): 99
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 99
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 2
+  European Central Bank (Press Releases): 3
+  Bank of England (News): 4
+  Bank of Japan (What's New): 3
+  Reuters (Business, via Google News): 100
+  Reuters (Markets, via Google News): 23
+  Financial Times (Markets): 12
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 12
+  BBC (Business): 22
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 29
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 6
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 63
+  Finnhub (forex): 1
+  Finnhub (merger): 9
+
+Articles: 868 fetched, 684 after dedupe
+Relevance filter: 496 kept, 188 dropped
+Brief 2026-12-18: 21 stories
+
+TOP STORIES
+  [5] GLOBAL rates_macro: Bank of Japan Raises Rates to 31-Year High as Inflation Accelerates
+  [5] GLOBAL rates_macro: ECB Lifts Rates to 2.75% while Bank of England Unexpectedly Holds at 4%
+  [5] GLOBAL oil_energy: Crude Oil Heads for 5% Weekly Gain as Iran Escalates Strait of Hormuz Tanker Attacks
+  [4] US     companies: US Congress Passes Landmark Bill Banning Chinese Vehicles Through 2042
+  [4] US     earnings: Tech Equities Volatile as Micron Guidance Cools AI Momentum and Lutnick Faces Senate Heat
+  [4] GLOBAL deals_ipos: Global M&A Value Climbs to $5.6 Trillion in 2026 Driven by Artificial Intelligence Megadeals
+UAE (3)
+  [4] deals_ipos: Khazna Secures $1.33 Billion Debt Facility to Expand UAE AI Data Center Infrastructure
+  [4] banking: Dubai Proposes 75% Reduction in Minimum Capital Requirements for Investment Firms
+  [3] banking: Abu Dhabi Islamic Bank Prepares Trading of Dh1.75 Billion Rights Issue Shares on ADX
+US (3)
+  [4] banking: Block Agrees to Nearly $1 Billion Penalty in US Anti-Money Laundering Criminal Settlement
+  [4] earnings: Nike Stumbles as Net Income and Sales Miss Forecasts Amid Steep China Contraction
+  [3] rates_macro: US Single-Family Housing Starts Plunge 7.1% as Mortgage Rates Dampen Construction
+CHINA (3)
+  [4] deals_ipos: Chinese IPO Filings Tumble 94% as Regulators Constrict Supply to Defend Stock Markets
+  [3] deals_ipos: Chipmaker Rayson Hi-Tech Soars 52% in Hong Kong Debut Following $129 Million IPO
+  [3] rates_macro: China Youth Unemployment Eases to 16.7% as Beijing Ramps Up Targeted Policy Support
+RUSSIA (3)
+  [4] oil_energy: Russian Oil Refinery Runs Fall to Post-Soviet Low of 3.3 Million Bpd Amid Relentless Drone Strikes
+  [4] banking: Kremlin Signals Openness to Western Bank Exits, Paving Way for Raiffeisen 60% Discount Sale
+  [3] rates_macro: Russia's Inflation Climbs to 7.3% as Central Bank Prepares to Hold Key Rate
+GLOBAL (3)
+  [4] rates_macro: India and European Union Ink Landmark Free Trade Agreement Cutting Tariffs on 91% of Goods
+  [4] oil_energy: ExxonMobil and Partners Reach $13.85 Billion Final Investment Decision on Papua LNG Project
+  [3] rates_macro: UK Retail Sales Rebound in November Driven by GTA VI Launch and Black Friday Demand
