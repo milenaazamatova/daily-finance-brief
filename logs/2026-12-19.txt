@@ -1,0 +1,82 @@
+Daily Finance Brief run 2026-12-19 12:51 Dubai
+
+Sources:
+  The National (Business): 3
+  Gulf News (Business): 8
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): FAILED HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:arabianbusiness.com/business+when:1d&hl=en-AE&gl=AE&ceid=AE:en
+  Zawya (Business, via Google News): 6
+  Zawya (Economy, via Google News): FAILED HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:zawya.com/en/economy+when:1d&hl=en-AE&gl=AE&ceid=AE:en
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 1
+  CNBC (Finance): 4
+  CNBC (Business): 4
+  CNBC (Economy): 0
+  CNBC (Earnings): 3
+  CNBC (Investing): 1
+  WSJ (Markets): 19
+  WSJ (US Business): 27
+  WSJ (Economy): 6
+  New York Times (Business): 19
+  New York Times (Economy): 1
+  New York Times (DealBook): 4
+  South China Morning Post (Business): 7
+  South China Morning Post (China Economy): 10
+  South China Morning Post (Companies): 4
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 94
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 1
+  European Central Bank (Press Releases): 2
+  Bank of England (News): 1
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): FAILED HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:reuters.com/business+when:1d&hl=en-US&gl=US&ceid=US:en
+  Reuters (Markets, via Google News): 13
+  Financial Times (Markets): 19
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 8
+  BBC (Business): 9
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 20
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 2
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 33
+  Finnhub (forex): 1
+  Finnhub (merger): 11
+
+Articles: 607 fetched, 472 after dedupe
+Relevance filter: 329 kept, 143 dropped
+Brief 2026-12-19: 20 stories
+
+TOP STORIES
+  [5] GLOBAL rates_macro: Bank of Japan Hikes Interest Rate to 31-Year High of 1.5%
+  [5] GLOBAL rates_macro: ECB Hikes Benchmark Rates by 25 Basis Points as European Equities Advance
+  [5] UAE    oil_energy: Middle East Tanker Attacks Spark Best Weekly Crude Rally Since September as UAE Markets Slide
+  [4] US     earnings: Wall Street Extends Weekly Rally While Micron Drags on Semiconductor Sentiment
+  [4] US     rates_macro: Fed's Williams Warns AI Demand Could Spur Inflation as Dollar Climbs and Gold Slides
+  [4] RUSSIA rates_macro: Bank of Russia Holds Policy Rate at Peak Level as Wartime Inflation Persists
+UAE (3)
+  [3] banking: WhiteBIT Secures Virtual Assets Regulatory Authority License to Expand in Dubai
+  [3] banking: ADNOC and Comera Expand Industrial Financing Programme Across the UAE
+  [3] deals_ipos: Consertus Acquires Middle East Landscape Architecture Firm Cracknell
+US (3)
+  [4] companies: US Blacklists 47 Companies Tied to AI Smuggling and Nvidia Chip Inquiries
+  [4] banking: US Prosecutors Allege Former Citigroup Bankers Disguised $1B Russian Loan Scheme
+  [3] banking: Federal Reserve Eases Bank Capital Requirements Amid Growing Executive Influence
+CHINA (3)
+  [4] deals_ipos: Alternative Asset Manager PAG Expands Acquisitions of Distressed Chinese Real Estate Assets
+  [3] oil_energy: China to Introduce Zero-Carbon Nuclear Power Certificates in 2027
+  [3] companies: US Congress Passes Legislation Imposing 15-Year Ban on Chinese Connected Vehicles
+RUSSIA (2)
+  [4] deals_ipos: Russia Clears Legal Framework for Squeeze-Outs of Foreign Shareholders
+  [3] oil_energy: Russian Fuel Subsidies Surge Toward Yearly Records as Refinery Constraints Mount
+GLOBAL (3)
+  [4] deals_ipos: Germany's MTU Aero Engines Weighs Counter-Offer for UK Aerospace Group Melrose
+  [3] markets: Historic Aluminium Short Squeeze on the London Metal Exchange Distorts Pricing
+  [3] banking: Macquarie Surrenders UK Telecom Group KCom to Lenders After £500M Writedown
