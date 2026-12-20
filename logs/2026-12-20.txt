@@ -1,0 +1,79 @@
+Daily Finance Brief run 2026-12-20 12:56 Dubai
+
+Sources:
+  The National (Business): 2
+  Gulf News (Business): 6
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 2
+  Zawya (Business, via Google News): 0
+  Zawya (Economy, via Google News): 0
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 0
+  CNBC (Business): 0
+  CNBC (Economy): 0
+  CNBC (Earnings): 1
+  CNBC (Investing): 0
+  WSJ (Markets): 1
+  WSJ (US Business): 7
+  WSJ (Economy): 0
+  New York Times (Business): 8
+  New York Times (Economy): 0
+  New York Times (DealBook): 1
+  South China Morning Post (Business): 4
+  South China Morning Post (China Economy): 2
+  South China Morning Post (Companies): 1
+  China economy (search - Reuters, FT, Bloomberg): 96
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 33
+  Russia economy (search - Reuters, FT, Bloomberg): 25
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 11
+  Reuters (Markets, via Google News): 0
+  Financial Times (Markets): 3
+  Financial Times (Companies): 11
+  Financial Times (Global Economy): 0
+  BBC (Business): 3
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 6
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 0
+  Investing.com (Commodities): 1
+  Investing.com (Economic Indicators): 0
+  Finnhub (general): 16
+  Finnhub (forex): 0
+  Finnhub (merger): 1
+
+Articles: 261 fetched, 200 after dedupe
+Relevance filter: 111 kept, 89 dropped
+Brief 2026-12-20: 17 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: Oil Spikes 5% Weekly as Tanker Attacks and Port Threats Escalate Across Gulf and Red Sea
+  [5] GLOBAL rates_macro: ECB and Bank of Japan Hike Benchmark Rates as Major Central Banks Diverge
+  [5] CHINA  rates_macro: China Announces Proactive 2027 Fiscal Policy Following Severe 20% Market Rout
+  [4] US     markets: US Treasury Yields Near 5% Squeeze Bitcoin and Digital Asset Valuations
+  [4] UAE    banking: Dubai Islamic Bank Shareholders Approve Emirates Islamic Bank Acquisition
+  [4] CHINA  deals_ipos: Hong Kong IPO Activity Stalls as Backlog Swells Past 600 Listing Applications
+UAE (2)
+  [3] deals_ipos: UAE Sovereign-Linked Gold Venture Faces Legal Challenge Over Venezuelan Asset Rights
+  [2] companies: UAE Enforces Price Reductions on Nearly 100 Pharmaceutical Products
+US (2)
+  [3] banking: US Senate Confirms Trump's CFPB Director Johnson Ahead of Planned Workforce Cuts
+  [3] other: US Treasury Lifts Sanctions on Six Corporate Entities and Nine Commercial Tankers
+CHINA (2)
+  [3] companies: JAC Issues Recall on 25,000 Huawei-Partnered Maextro Luxury EVs Following Brake Flaw
+  [3] companies: Domestic Chinese Luxury Labels Capture High-End Mall Footprint Over European Rivals
+RUSSIA (2)
+  [3] oil_energy: Ukrainian Drone Strikes Target Southern Russian Ilsky Oil Refinery
+  [2] rates_macro: Russian Authorities Seek FX Volatility Curbs as MOEX Equities Trade Flat
+GLOBAL (3)
+  [4] oil_energy: Iraq Woos US Oil Majors Exxon and Chevron Amid Strained OPEC Relations
+  [3] deals_ipos: Vitol Secures 50% Stake in South Korea's Incheon Refinery for $680 Million
+  [3] markets: Sovereign Wealth Funds Review UK Real Estate Portfolios Ahead of Imminent Tax Reforms
