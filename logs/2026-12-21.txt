@@ -1,0 +1,76 @@
+Daily Finance Brief run 2026-12-21 13:59 Dubai
+
+Sources:
+  The National (Business): 7
+  Gulf News (Business): 12
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 7
+  Zawya (Economy, via Google News): 8
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 0
+  CNBC (Business): 3
+  CNBC (Economy): 0
+  CNBC (Earnings): 0
+  CNBC (Investing): 2
+  WSJ (Markets): 14
+  WSJ (US Business): 17
+  WSJ (Economy): 0
+  New York Times (Business): 8
+  New York Times (Economy): 0
+  New York Times (DealBook): 0
+  South China Morning Post (Business): 8
+  South China Morning Post (China Economy): 7
+  South China Morning Post (Companies): 3
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 46
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 3
+  Reuters (Business, via Google News): 23
+  Reuters (Markets, via Google News): 4
+  Financial Times (Markets): 3
+  Financial Times (Companies): 20
+  Financial Times (Global Economy): 11
+  BBC (Business): 5
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 20
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 1
+  Investing.com (Commodities): 4
+  Investing.com (Economic Indicators): 9
+  Finnhub (general): 30
+  Finnhub (forex): 1
+  Finnhub (merger): 5
+
+Articles: 502 fetched, 354 after dedupe
+Relevance filter: 253 kept, 101 dropped
+Brief 2026-12-21: 14 stories
+
+TOP STORIES
+  [5] GLOBAL deals_ipos: Altria and Japan Tobacco Sweeten Takeover Offer for Imperial Brands to £29.87 Billion
+  [5] US     rates_macro: US Senate Passes AI Chip Export Controls Amid Rising Geopolitical Tensions
+  [5] GLOBAL oil_energy: Middle East Energy Supply Fears Surge as Tankers Are Struck Near Iraq and Saudi Arabia
+  [4] GLOBAL deals_ipos: French Consortium Formally Agrees to Acquire Altice's SFR for Nearly $21.7 Billion
+  [4] GLOBAL oil_energy: Anglo American Suspends Chilean Copper Mine Operation Amid Environmental Crisis
+  [4] GLOBAL earnings: Kering to Take $1.28 Billion Impairment Charge on Valentino Stake
+UAE (2)
+  [3] banking: Sarwa Expands International Investment Platform to Include UK and Global Equities
+  [3] banking: Global Investment Banks Deepen Wealth Management Push in UAE Despite Regional Tensions
+US (1)
+  [3] markets: US Stock Futures Rise Amid Tech-Led Sentiment Ahead of Holiday-Shortened Week
+CHINA (2)
+  [3] rates_macro: China Keeps Loan Prime Rates Unchanged for Nineteenth Successive Month
+  [3] companies: Genscript Shares Surge on Aggressive Capacity Expansion and AI Drug Discovery Demand
+RUSSIA (2)
+  [3] rates_macro: EC Lowers Russia Economic Outlook While Domestic Regions Swap Cheap Loans for Bank Debt
+  [3] oil_energy: Russian LNG Output Holds Steady for 2026 Despite Western Sanctions and Supply Shifts
+GLOBAL (1)
+  [3] rates_macro: Global Markets Brace for Volatile 2027 Amid Inflation, Geopolitics, and Central Bank Scrutiny
