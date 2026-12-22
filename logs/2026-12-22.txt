@@ -1,0 +1,80 @@
+Daily Finance Brief run 2026-12-22 13:46 Dubai
+
+Sources:
+  The National (Business): 9
+  Gulf News (Business): 12
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 2
+  Zawya (Business, via Google News): 25
+  Zawya (Economy, via Google News): 19
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 1
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 4
+  CNBC (Business): 1
+  CNBC (Economy): 1
+  CNBC (Earnings): 0
+  CNBC (Investing): 2
+  WSJ (Markets): 27
+  WSJ (US Business): 33
+  WSJ (Economy): 2
+  New York Times (Business): 11
+  New York Times (Economy): 1
+  New York Times (DealBook): 3
+  South China Morning Post (Business): 12
+  South China Morning Post (China Economy): 7
+  South China Morning Post (Companies): 4
+  China economy (search - Reuters, FT, Bloomberg): 95
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 86
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 3
+  European Central Bank (Press Releases): 2
+  Bank of England (News): 1
+  Bank of Japan (What's New): 3
+  Reuters (Business, via Google News): 62
+  Reuters (Markets, via Google News): 9
+  Financial Times (Markets): 10
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 14
+  BBC (Business): 10
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 23
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 5
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 96
+  Finnhub (forex): 1
+  Finnhub (merger): 13
+
+Articles: 775 fetched, 588 after dedupe
+Relevance filter: 451 kept, 137 dropped
+Brief 2026-12-22: 18 stories
+
+TOP STORIES
+  [5] US     markets: US Congress Passes Strict AI Chip Export Restrictions Targeting China
+  [5] US     rates_macro: Sticky Inflation Expectations Drive US Dollar Up and Gold to Three-Week Low
+  [4] GLOBAL oil_energy: Global Oil Prices Fluctuate Amid Middle East Shipping Disruptions and Surplus Forecasts
+  [4] US     banking: Federal Reserve Maintains Bank Capital Requirements and Shelves Revised Liquidity Rules
+  [4] GLOBAL banking: Commerzbank Executive Leadership Steps Down Following UniCredit Ownership Push
+UAE (3)
+  [3] deals_ipos: ADIA Unit Leads $1 Billion Continuation Vehicle Managed by Primavera Capital
+  [3] companies: Aldar Realizes Dh5.5 Billion in Sales from New Dubai Residential Project
+  [3] rates_macro: UAE Enacts Corporate Regulations for Free Zone Transfers and E-Invoicing Updates
+US (2)
+  [4] markets: Anthropic Shares Slump Following Nasdaq 100 Debut Amid Valuation Concerns
+  [3] deals_ipos: Capital One Agrees to Acquire Cars.com for $993 Million to Boost Auto Finance
+CHINA (3)
+  [4] rates_macro: Record-Low Chinese Bond Yields Fuel Stagnation and Balance Sheet Worries
+  [4] rates_macro: Beijing Reaffirms Pledge to Defuse Local Government Hidden Debt Risks by 2028
+  [3] companies: China Permits Drug Developers to Determine Initial Prices for Novel Therapies
+RUSSIA (3)
+  [4] oil_energy: Russian Crude Oil Production Falls to 23-Year Low Following Refinery Attacks
+  [3] markets: Citi Completes Sale of Frozen Russian Assets Including Lukoil Following US Approvals
+  [3] rates_macro: Russia's National Welfare Fund Rebounds to $157.2 Billion as Fiscal Buffers Expand
+GLOBAL (2)
+  [4] rates_macro: European Central Bank Eyes Further Monetary Tightening while Updating Capital Rules
+  [3] deals_ipos: Imperial Brands Rejects Sweetened £29 Billion Takeover Bid from Altria and Japan Tobacco
