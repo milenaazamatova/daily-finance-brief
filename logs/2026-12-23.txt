@@ -1,0 +1,82 @@
+Daily Finance Brief run 2026-12-23 13:29 Dubai
+
+Sources:
+  The National (Business): 8
+  Gulf News (Business): 15
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 12
+  Zawya (Economy, via Google News): 11
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 1
+  CNBC (Business): 1
+  CNBC (Economy): 1
+  CNBC (Earnings): 0
+  CNBC (Investing): 1
+  WSJ (Markets): 26
+  WSJ (US Business): 31
+  WSJ (Economy): 6
+  New York Times (Business): 12
+  New York Times (Economy): 1
+  New York Times (DealBook): 4
+  South China Morning Post (Business): 11
+  South China Morning Post (China Economy): 9
+  South China Morning Post (Companies): 5
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 64
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 3
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 2
+  Reuters (Business, via Google News): 58
+  Reuters (Markets, via Google News): 5
+  Financial Times (Markets): 9
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 10
+  BBC (Business): 9
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 29
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 6
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 69
+  Finnhub (forex): 1
+  Finnhub (merger): 7
+
+Articles: 693 fetched, 524 after dedupe
+Relevance filter: 389 kept, 135 dropped
+Brief 2026-12-23: 20 stories
+
+TOP STORIES
+  [5] US     markets: US Passes AI Chip Export Curbs Triggering Global Tech Selloff and Nvidia Debt Downgrade
+  [5] GLOBAL oil_energy: Global Oil Markets Swing as Gulf Tanker Strikes Threaten Supply While Trump Cools War Rhetoric
+  [5] US     rates_macro: US Dollar Holds Near 21-Month High as Markets Await Crucial PCE Inflation Print
+  [4] CHINA  rates_macro: China Considers Rare Earth Export Curbs in Retaliation for US Semiconductor Restrictions
+  [4] GLOBAL deals_ipos: Global M&A Value Climbs 16% to $5.1 Trillion Driven by Wave of Megadeals
+  [4] GLOBAL rates_macro: Bank of Japan Signals Continued Rate Hikes as Government Prepares Record $939 Billion Budget
+UAE (3)
+  [4] deals_ipos: Abu Dhabi's EXG to Acquire 51% Majority Stake in Dubai Tanker Operator at AED 3.2 Billion Valuation
+  [4] banking: ADIA Unit Leads $1 Billion Private Equity Continuation Fund Managed by Primavera Capital
+  [3] deals_ipos: Abu Dhabi AI Startup Open Innovation AI Targets $3 Billion Valuation in Capital Raise
+US (3)
+  [4] rates_macro: US Consumer Confidence Drops to 92.2 in December Amid Market Volatility
+  [3] deals_ipos: Apollo Global to Buy Shell's Silicon Ranch Stake for $1.46 Billion
+  [3] earnings: KB Home Revenue Declines 9% as Elevated Mortgage Rates Pressure Housing Demand
+CHINA (3)
+  [4] markets: Chinese Investors Shift Capital into US Equities as Treasury Holdings Drop to 2008 Lows
+  [3] deals_ipos: New World Development Advances HK$24.9 Billion Rights Issue Following Proxy Backing
+  [3] banking: Compressed Net Interest Margins Keep China Benchmark Lending Rates Frozen for 19th Month
+RUSSIA (2)
+  [3] oil_energy: Russian Seaborne Crude Shipments Fall to Six-Week Low as Refineries Resume Processing
+  [2] other: Bank of Russia Updates Shareholder Meeting Rules for Joint-Stock Companies
+GLOBAL (3)
+  [4] banking: Spanish Supreme Court Orders Santander to Pay Andrea Orcel €41 Million in Breach of Contract Suit
+  [4] banking: Commerzbank CEO Offers Resignation Amid Pressure from UniCredit for Board Reshuffle
+  [3] banking: Citigroup Receives Regulatory Approval for Full-Service Banking Branch in Saudi Arabia
