@@ -1,0 +1,81 @@
+Daily Finance Brief run 2026-12-24 13:45 Dubai
+
+Sources:
+  The National (Business): 7
+  Gulf News (Business): 22
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 3
+  Zawya (Business, via Google News): 16
+  Zawya (Economy, via Google News): 9
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 2
+  CNBC (Business): 1
+  CNBC (Economy): 2
+  CNBC (Earnings): 0
+  CNBC (Investing): 1
+  WSJ (Markets): 26
+  WSJ (US Business): 28
+  WSJ (Economy): 9
+  New York Times (Business): 13
+  New York Times (Economy): 2
+  New York Times (DealBook): 3
+  South China Morning Post (Business): 13
+  South China Morning Post (China Economy): 8
+  South China Morning Post (Companies): 5
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 1
+  bne IntelliNews (Russia, via Google News): 39
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 5
+  European Central Bank (Press Releases): 1
+  Bank of England (News): 1
+  Bank of Japan (What's New): 3
+  Reuters (Business, via Google News): 57
+  Reuters (Markets, via Google News): 13
+  Financial Times (Markets): 11
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 8
+  BBC (Business): 10
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 26
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 5
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 42
+  Finnhub (forex): 1
+  Finnhub (merger): 8
+
+Articles: 666 fetched, 497 after dedupe
+Relevance filter: 352 kept, 145 dropped
+Brief 2026-12-24: 19 stories
+
+TOP STORIES
+  [5] US     rates_macro: US Core PCE Inflation Accelerates to 3.8%, Solidifying Fed Interest Rate Hike Expectations
+  [5] GLOBAL markets: US and China Extend Trade Truce for Six Months as Trump Signals Doubts Over Chip Bill
+  [5] GLOBAL oil_energy: Oil Prices Fall Below $90 as US Rules Out Immediate Military Action Against Iran
+  [4] GLOBAL deals_ipos: Imperial Brands Provisionally Backs Revised $38.5 Billion Takeover Offer from Altria and Japan Tobacco
+  [4] UAE    banking: Emirates NBD Moves to Acquire Majority Stake in Dubai Islamic Bank from Government
+  [4] RUSSIA rates_macro: Bank of Russia Freezes Key Rate at 14% as Companies Face Severe Debt Wall
+UAE (3)
+  [3] deals_ipos: Abu Dhabi's IRH to Invest $1.25 Billion in Energy Unit of India's Essar Group
+  [3] oil_energy: Abu Dhabi's XRG Expands Australian Gas Portfolio with Stake in Woodside's Browse Project
+  [3] deals_ipos: Emirati Royal-Backed Investors Divest Stake in Trump Crypto Venture
+US (2)
+  [4] markets: Wall Street Share Buybacks Hit Record $1.2 Trillion Amid Hardware and Semiconductor Spending Shift
+  [3] rates_macro: US New Home Sales Fall to Four-Year Low as Mortgage Rates Suppress Buyer Demand
+CHINA (3)
+  [3] companies: Pure Electric Vehicles Exceed 50% Sales Share in China as Battery Tech Advances
+  [3] companies: China Fines Japanese Affiliates Record $66 Million for Unlicensed Critical Mineral Exports
+  [3] markets: Tencent Leads Record $19 Billion Hong Kong Stock Buyback Wave Amid Market Rout
+RUSSIA (2)
+  [3] oil_energy: Russia's Annual Oil and Gas Revenue Drops to Six-Year Low Despite Global Price Surges
+  [2] oil_energy: Russian Domestic Gasoline Inflation Slows as Refinery Repairs Complete
+GLOBAL (3)
+  [4] rates_macro: Japan Launches $235 Billion Five-Year Fiscal Blitz While BOJ Assesses AI Inflation Impact
+  [3] companies: Nissan Explores Automotive Alliance with Toyota and Honda Amid Mounting Debt Obligations
+  [3] deals_ipos: Carlsberg India Surges on Mumbai Debut Following $400 Million IPO
