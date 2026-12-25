@@ -1,0 +1,76 @@
+Daily Finance Brief run 2026-12-25 13:48 Dubai
+
+Sources:
+  The National (Business): 4
+  Gulf News (Business): 21
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 13
+  Zawya (Economy, via Google News): 4
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 1
+  CNBC (Business): 0
+  CNBC (Economy): 0
+  CNBC (Earnings): 0
+  CNBC (Investing): 1
+  WSJ (Markets): 15
+  WSJ (US Business): 19
+  WSJ (Economy): 4
+  New York Times (Business): 11
+  New York Times (Economy): 2
+  New York Times (DealBook): 1
+  South China Morning Post (Business): 7
+  South China Morning Post (China Economy): 3
+  South China Morning Post (Companies): 2
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 63
+  Russia economy (search - Reuters, FT, Bloomberg): 100
+  Bank of Russia (Events & press releases, in Russian): 2
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 2
+  Reuters (Business, via Google News): 26
+  Reuters (Markets, via Google News): 5
+  Financial Times (Markets): 4
+  Financial Times (Companies): 14
+  Financial Times (Global Economy): 3
+  BBC (Business): 9
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 20
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 5
+  Investing.com (Commodities): 7
+  Investing.com (Economic Indicators): 1
+  Finnhub (general): 22
+  Finnhub (forex): 1
+  Finnhub (merger): 2
+
+Articles: 515 fetched, 368 after dedupe
+Relevance filter: 258 kept, 110 dropped
+Brief 2026-12-25: 14 stories
+
+TOP STORIES
+  [5] US     deals_ipos: US Approves AI Chip Restrictions on China Despite Bilateral Trade Truce Extension
+  [5] US     rates_macro: Sticky US Inflation Above Target Drives Treasury Yields and Bolsters Rate Hike Worries
+  [4] GLOBAL rates_macro: Tokyo Core Inflation Reaches 18-Month Peak, Solidifying Rationale for BOJ Rate Increases
+  [4] GLOBAL deals_ipos: Imperial Brands Backs Proposed £30 Billion Joint Takeover by Altria and Japan Tobacco
+  [4] GLOBAL oil_energy: Global Energy Import Bill Surges by $680 Billion as Shipping Vulnerabilities and Geopolitics Linger
+UAE (3)
+  [4] oil_energy: ADNOC L&S and ADNOC Drilling Secure $1.7 Billion in Strategic Fleet Expansion and Service Contracts
+  [3] rates_macro: Abu Dhabi Non-Oil Foreign Trade Grows 9.3% in Nine Months to Reach Dh334 Billion
+  [3] deals_ipos: IRH Global Trading Commits $1.25 Billion Strategic Investment into Essar Energy Platform
+US (1)
+  [3] deals_ipos: Ares Management to Acquire Infrastructure Unit XPLR for $1 Billion in All-Cash Deal
+CHINA (2)
+  [4] rates_macro: China Pledges Accelerated Fiscal Spending for 2027 as Equities Erase Policy-Induced Rally
+  [3] banking: Hong Kong Investment Banks Launch Hiring Drive as Initial Public Offerings Rebound
+RUSSIA (1)
+  [3] banking: Russian Corporate Credit Maintains Rapid Expansion Despite Escalating Reinsurer Sabotage Losses
+GLOBAL (2)
+  [4] rates_macro: Japan Approves Record $937 Billion Budget for FY2027 Amid Debt Sustainability Concerns
+  [3] deals_ipos: Indian Engineering Firm Quest Global Files for $1.2 Billion IPO
