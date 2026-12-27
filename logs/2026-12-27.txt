@@ -1,0 +1,77 @@
+Daily Finance Brief run 2026-12-27 13:44 Dubai
+
+Sources:
+  The National (Business): 2
+  Gulf News (Business): 4
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 0
+  Zawya (Economy, via Google News): 0
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 0
+  CNBC (Business): 0
+  CNBC (Economy): 0
+  CNBC (Earnings): 0
+  CNBC (Investing): 1
+  WSJ (Markets): 2
+  WSJ (US Business): 5
+  WSJ (Economy): 2
+  New York Times (Business): 6
+  New York Times (Economy): 0
+  New York Times (DealBook): 1
+  South China Morning Post (Business): 4
+  South China Morning Post (China Economy): 3
+  South China Morning Post (Companies): 1
+  China economy (search - Reuters, FT, Bloomberg): 80
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 98
+  Russia economy (search - Reuters, FT, Bloomberg): 30
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 10
+  Reuters (Markets, via Google News): 1
+  Financial Times (Markets): 4
+  Financial Times (Companies): 11
+  Financial Times (Global Economy): 3
+  BBC (Business): 5
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 6
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 4
+  Investing.com (Forex): 0
+  Investing.com (Commodities): 3
+  Investing.com (Economic Indicators): 2
+  Finnhub (general): 17
+  Finnhub (forex): 0
+  Finnhub (merger): 0
+
+Articles: 316 fetched, 239 after dedupe
+Relevance filter: 143 kept, 96 dropped
+Brief 2026-12-27: 15 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: Hormuz Tanker Mine Strikes Cause Catastrophic Oil Spills and Threaten Crude Transit
+  [5] US     markets: Wall Street Value Stocks Beat Growth Equities by Widest Margin in Decades
+  [4] GLOBAL rates_macro: Global Real House Prices Suffer Longest Sustained Contraction Since 2008
+  [4] GLOBAL rates_macro: Incoming ECB President Faces Sovereign Debt and Sticky Inflation Challenges
+  [4] RUSSIA oil_energy: Russian LNG Tankers Race for EU Terminals Ahead of January 1 Import Bans
+  [4] CHINA  rates_macro: China Industrial Profit Growth Slows in November Amid Subdued Demand
+UAE (1)
+  [3] rates_macro: Indian Real Estate Investors in Dubai Face Strict December 31 Asset Reporting Deadline
+US (2)
+  [4] companies: Super Micro Investigated for Diverting Advanced Nvidia AI Chips to Restricted Buyers
+  [3] banking: Coinbase Discloses Cyber Intrusion Leading to Corporate Cash Theft
+CHINA (2)
+  [4] markets: Chinese Securities Group Urges Coordinated State Measures to Stabilize Equities
+  [3] banking: AI-Powered Cyberattacks Breach Accounts Across 50 Chinese Payment Companies
+RUSSIA (2)
+  [4] rates_macro: Bank of Russia Considers February Interest Rate Hike as Inflation Remains Stubborn
+  [3] banking: Russian Lenders Post Record Profits While Samolet and Heavy Industry Seek Debt Restructuring
+GLOBAL (2)
+  [3] banking: Italian Banking Consolidation Intensifies as Government National Champion Plan Backfires
+  [3] companies: SK Hynix Begins Mass Production of Next-Generation HBM4E Chips Amid AI Rivalry
