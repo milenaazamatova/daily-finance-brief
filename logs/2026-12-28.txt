@@ -1,0 +1,79 @@
+Daily Finance Brief run 2026-12-28 14:45 Dubai
+
+Sources:
+  The National (Business): 2
+  Gulf News (Business): 18
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 0
+  Zawya (Business, via Google News): 17
+  Zawya (Economy, via Google News): 6
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 1
+  CNBC (Business): 0
+  CNBC (Economy): 2
+  CNBC (Earnings): 0
+  CNBC (Investing): 0
+  WSJ (Markets): 17
+  WSJ (US Business): 7
+  WSJ (Economy): 2
+  New York Times (Business): 8
+  New York Times (Economy): 0
+  New York Times (DealBook): 0
+  South China Morning Post (Business): 10
+  South China Morning Post (China Economy): 5
+  South China Morning Post (Companies): 5
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 81
+  Russia economy (search - Reuters, FT, Bloomberg): 71
+  Bank of Russia (Events & press releases, in Russian): 1
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 1
+  Reuters (Business, via Google News): 18
+  Reuters (Markets, via Google News): 6
+  Financial Times (Markets): 6
+  Financial Times (Companies): 20
+  Financial Times (Global Economy): 4
+  BBC (Business): 7
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 22
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 2
+  Investing.com (Commodities): 6
+  Investing.com (Economic Indicators): 4
+  Finnhub (general): 34
+  Finnhub (forex): 1
+  Finnhub (merger): 0
+
+Articles: 504 fetched, 356 after dedupe
+Relevance filter: 247 kept, 109 dropped
+Brief 2026-12-28: 17 stories
+
+TOP STORIES
+  [5] US     markets: US AI Chip Export Controls Bill to Become Law Without Executive Signature, Rattling Global Tech Equities
+  [5] US     markets: US Military Strike on Cuban Facilities Triggers Safe-Haven Demand and Equity Pullback
+  [4] US     rates_macro: Markets Price in Fed Rate Hike Bets Ahead of FOMC Minutes as Trump Escalates Fed Criticism
+  [4] CHINA  banking: Massive AI-Driven Cyberattacks Target Chinese Payment Systems, Driving Bank Security Upgrades
+  [4] GLOBAL oil_energy: Oil Prices Fluctuate as US-Iran Diplomacy Talks Offset Middle East Tanker Incidents
+  [4] GLOBAL rates_macro: Bank of Japan Expresses Inflation Concerns Over Weak Yen as Currency Nears Five-Month Low
+UAE (2)
+  [3] other: Dubai Enacts Updated Real Estate Rental Regulations Governing Disputes and Eviction Procedures
+  [3] rates_macro: UAE Clarifies Foreign Airline and Shipping Tax Exemption Criteria Under Corporate Tax Rules
+US (2)
+  [3] markets: US Municipal Bond Yields Touch 20-Year Highs, Rivaling Equity Market Returns
+  [3] markets: US Equity Mutual Funds and ETFs Record Largest Weekly Capital Inflow in Five Weeks
+CHINA (3)
+  [4] companies: Singapore Charges Megaspeed Over Suspected Evasion of US AI Chip Export Sanctions on China
+  [3] rates_macro: PBOC Issues Warning Against Excessive Speculation as Government Bond Yields Touch Record Lows
+  [3] deals_ipos: Mainland Chinese Corporate IPO Listings in US Equity Markets Fall to Multi-Year Low
+RUSSIA (2)
+  [3] oil_energy: Russia Prepares to Redirect LNG Shipments Away From Europe Ahead of Impending EU Import Ban
+  [2] banking: Bank of Russia Regulates Banking Commission Caps for Cash Deposits via Third-Party ATMs
+GLOBAL (2)
+  [3] rates_macro: Reserve Bank of India Relaxes Foreign Capital Controls on Corporate Debt Markets
+  [3] deals_ipos: Japan's SMFG Pursues Majority Acquisition of India's Yes Bank Amid Regional Credit Expansion
