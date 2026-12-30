@@ -1,0 +1,83 @@
+Daily Finance Brief run 2026-12-30 14:12 Dubai
+
+Sources:
+  The National (Business): 8
+  Gulf News (Business): 17
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): FAILED HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:arabianbusiness.com/business+when:1d&hl=en-AE&gl=AE&ceid=AE:en
+  Zawya (Business, via Google News): 18
+  Zawya (Economy, via Google News): 12
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 1
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 1
+  CNBC (Business): 2
+  CNBC (Economy): 0
+  CNBC (Earnings): 0
+  CNBC (Investing): 1
+  WSJ (Markets): 20
+  WSJ (US Business): 20
+  WSJ (Economy): 3
+  New York Times (Business): 8
+  New York Times (Economy): 1
+  New York Times (DealBook): 3
+  South China Morning Post (Business): 16
+  South China Morning Post (China Economy): 6
+  South China Morning Post (Companies): 7
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 79
+  Russia economy (search - Reuters, FT, Bloomberg): FAILED HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Russia+(economy+OR+ruble+OR+%22central+bank%22+OR+oil)+(site:reuters.com+OR+site:ft.com+OR+site:bloomberg.com)+when:1d&hl=en-US&gl=US&ceid=US:en
+  Bank of Russia (Events & press releases, in Russian): 1
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 1
+  Reuters (Business, via Google News): 29
+  Reuters (Markets, via Google News): 8
+  Financial Times (Markets): 10
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 8
+  BBC (Business): 5
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 31
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 5
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 10
+  Finnhub (general): 76
+  Finnhub (forex): 1
+  Finnhub (merger): 2
+
+Articles: 565 fetched, 471 after dedupe
+Relevance filter: 338 kept, 133 dropped
+Brief 2026-12-30: 21 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: Global Oil Prices Drop Despite Middle East Tanker Attacks as US Inventories Surge
+  [5] US     rates_macro: US Dollar Reaches 22-Month High as Rising Treasury Yields Pressurize Global Equities
+  [5] GLOBAL deals_ipos: Global M&A Surpasses $5 Trillion Fueled by $1.2 Trillion Big Tech AI Capital Expenditure
+  [4] US     companies: Nvidia Faces Governance and Smuggling Controversies amid Shifting AI Market Dynamics
+  [4] CHINA  rates_macro: China Launches $6 Billion Bond Plan and EV Subsidies to Stimulate Domestic Demand
+  [4] GLOBAL companies: SK Hynix Commits $7 Billion to ASML Equipment to Expand Memory Chip Production
+UAE (3)
+  [4] deals_ipos: Gulf M&A Activity Hits Eight-Year Low While UAE Bankers Eye Strong 2027 IPO Pipeline
+  [3] deals_ipos: ADNOC Completes Transfer of 24.9% OMV Stake to International Investment Unit XRG
+  [3] companies: flydubai Expands Fleet to 100 Aircraft and Restores Key Flight Routes
+US (3)
+  [4] companies: Google AI Source Code Theft Triggers Federal Investigation into Cyber Vulnerabilities
+  [4] companies: Johnson & Johnson Advances $5.5 Billion Settlement to Resolve Mass Talc Lawsuits
+  [3] rates_macro: Rising AI Capital Spending Prompts Economists to Lift Fed Neutral Rate Estimates
+CHINA (3)
+  [4] markets: China State Asset Watchdog Directs Central SOEs to Support Stock Market via Share Buybacks
+  [4] deals_ipos: Chinese Semiconductor Firms CVA and XTX Surge over 100% in Hong Kong Trading Debuts
+  [3] markets: Hong Kong Mandatory Delistings Reach Three-Year High Amid Tighter Regulatory Enforcement
+RUSSIA (3)
+  [4] rates_macro: Russia's Services Sector Contracts sharply in December on Weak Domestic Demand
+  [3] banking: Russian Financial Group A7 Identifies as Key Channel for Sanctions Circumvention
+  [3] banking: Bank of Russia Advises Lenders to Restructure Loans in Designated Emergency Zones
+GLOBAL (3)
+  [4] companies: Kering Shares Fall to Decade Low Following CEO Remarks Regarding Top Gucci Clients
+  [3] companies: Reckitt Benckiser Agrees to $425 Million Settlement for US Baby Formula Lawsuits
+  [3] rates_macro: Eurozone Business Lending Expands in November Despite ECB Interest Rate Tightening
