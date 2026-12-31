@@ -1,0 +1,80 @@
+Daily Finance Brief run 2026-12-31 14:05 Dubai
+
+Sources:
+  The National (Business): 10
+  Gulf News (Business): 19
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 1
+  Zawya (Business, via Google News): 11
+  Zawya (Economy, via Google News): 8
+  US Federal Reserve (Monetary Policy): 1
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 3
+  CNBC (Business): 1
+  CNBC (Economy): 1
+  CNBC (Earnings): 0
+  CNBC (Investing): 0
+  WSJ (Markets): 25
+  WSJ (US Business): 21
+  WSJ (Economy): 6
+  New York Times (Business): 15
+  New York Times (Economy): 2
+  New York Times (DealBook): 4
+  South China Morning Post (Business): 11
+  South China Morning Post (China Economy): 7
+  South China Morning Post (Companies): 5
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 100
+  Russia economy (search - Reuters, FT, Bloomberg): 98
+  Bank of Russia (Events & press releases, in Russian): 2
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 46
+  Reuters (Markets, via Google News): 10
+  Financial Times (Markets): 15
+  Financial Times (Companies): 25
+  Financial Times (Global Economy): 7
+  BBC (Business): 9
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 23
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 7
+  Investing.com (Commodities): 10
+  Investing.com (Economic Indicators): 7
+  Finnhub (general): 89
+  Finnhub (forex): 1
+  Finnhub (merger): 6
+
+Articles: 726 fetched, 535 after dedupe
+Relevance filter: 359 kept, 176 dropped
+Brief 2026-12-31: 18 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: Oil Prices Surge Over 5% on Potential US Strikes Against Iran and Hormuz Tanker Incidents
+  [5] US     rates_macro: Fed Minutes Signal Stalled Inflation Progress and Renewed Appetite for 2027 Rate Hikes
+  [4] US     markets: US Enacts 15% Tariff on Refined Copper Imports, Triggering Global Metals Rally
+  [4] GLOBAL banking: Japan's SMBC to Acquire Control of India's Yes Bank in $5.7 Billion Cross-Border Takeover
+  [4] CHINA  banking: China Adopts Comprehensive Financial Law to Overhaul Systemic Oversight and Curb Fraud
+UAE (3)
+  [4] rates_macro: Dubai Q3 GDP Reaches Dh239 Billion Led by Expansion in Finance and Construction Sectors
+  [3] rates_macro: UAE Borrowers Face Prospective Rate Pressures in 2027 as Central Bank Mirrors Fed
+  [3] companies: Emirates Global Aluminium Restores Al Taweelah Smelter to Full Production Under Budget
+US (2)
+  [4] companies: NRG Energy Inks $3.2 Billion 15-Year Deal to Construct Power Plant for AI Hyperscaler
+  [3] companies: Snap Settles US Teen Social Media Addiction Lawsuits for Up to $500 Million
+CHINA (3)
+  [4] companies: Trump Signs Law Imposing 15-Year Ban on Chinese Cars Entering the US Through 2042
+  [4] rates_macro: China's Factory Activity Contracts for Third Consecutive Month in December
+  [3] markets: Mainland and Hong Kong Stocks Cap Frustrating 2026 as CSI 300 Drops 14%
+RUSSIA (3)
+  [4] rates_macro: Russia Overspends 2026 Federal Budget by $55 Billion Due to Escalating Security Costs
+  [3] banking: Bank of Russia Overhauls Rules to Enhance Investment Appeal of Subordinated Bank Debt
+  [3] oil_energy: Russian Energy Infrastructure Pressured by Drone Strikes and Impending EU LNG Bans
+GLOBAL (2)
+  [3] companies: Woolworths Suffers $647 Million Sales Loss Following Severe Holiday Cyberattacks
+  [3] oil_energy: European Offshore Wind Developers Review Projects as Surging Capital Costs Threaten Viability
