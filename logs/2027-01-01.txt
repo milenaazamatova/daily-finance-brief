@@ -1,0 +1,79 @@
+Daily Finance Brief run 2027-01-01 14:35 Dubai
+
+Sources:
+  The National (Business): 10
+  Gulf News (Business): 13
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 0
+  Zawya (Business, via Google News): 4
+  Zawya (Economy, via Google News): 3
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 0
+  CNBC (Business): 1
+  CNBC (Economy): 0
+  CNBC (Earnings): 0
+  CNBC (Investing): 0
+  WSJ (Markets): 17
+  WSJ (US Business): 20
+  WSJ (Economy): 5
+  New York Times (Business): 10
+  New York Times (Economy): 3
+  New York Times (DealBook): 0
+  South China Morning Post (Business): 8
+  South China Morning Post (China Economy): 5
+  South China Morning Post (Companies): 1
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 97
+  Russia economy (search - Reuters, FT, Bloomberg): 78
+  Bank of Russia (Events & press releases, in Russian): 1
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 29
+  Reuters (Markets, via Google News): 5
+  Financial Times (Markets): 6
+  Financial Times (Companies): 21
+  Financial Times (Global Economy): 8
+  BBC (Business): 11
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 32
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 10
+  Investing.com (Forex): 5
+  Investing.com (Commodities): 6
+  Investing.com (Economic Indicators): 6
+  Finnhub (general): 33
+  Finnhub (forex): 1
+  Finnhub (merger): 4
+
+Articles: 563 fetched, 418 after dedupe
+Relevance filter: 293 kept, 125 dropped
+Brief 2027-01-01: 17 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: Crude Oil Surges as Trump Weighs Iran Strikes, Capping 48% Gain in 2026
+  [5] US     rates_macro: Benchmark 10-Year US Treasury Yield Finishes Year Above 5% for First Time Since 2001
+  [4] US     markets: US Imposes 35% Tariff on Canadian Car Imports, Reigniting Trade Conflict
+  [4] CHINA  companies: US Enacts 15-Year Ban on Chinese Cars as Beijing Prepares Countermeasures
+  [4] CHINA  companies: Chinese Court Declares Evergrande's Main Onshore Real Estate Unit Bankrupt
+  [4] GLOBAL markets: US Imposes 15% Tariff on Refined Copper Imports, Driving Global Price Spike
+UAE (2)
+  [4] deals_ipos: Abu Dhabi's Mubadala Reclaims Top Spot in Global Sovereign Wealth Rankings
+  [3] oil_energy: UAE Lowers Retail Petrol and Diesel Fuel Prices for January 2027
+US (2)
+  [3] companies: Nvidia Examines Path to Rebound After 28% Valuation Plunge in 2026
+  [3] rates_macro: Largest US Public Corporations Cut Net Headcount in 2026 Restructuring
+CHINA (2)
+  [3] companies: BYD Vehicle Sales Plateau at 4.6 Million Units as Price Competition Intensifies
+  [3] companies: China Publishes Draft AI Law to Address Extreme Risks and Counter External Curbs
+RUSSIA (2)
+  [3] rates_macro: Bank of Russia Hawks Push for 15-16% Key Rate as Monetary Easing Halts
+  [3] oil_energy: Russian LNG Exports Climb 12.5% to 34.1 Million Tonnes Ahead of EU Sanctions
+GLOBAL (3)
+  [4] rates_macro: South Korea Sets Historic Export Record in 2026 Fueled by AI Semiconductor Demand
+  [3] markets: Indian Rupee and Sovereign Bonds Slump as Oil Hits $90 and US Yields Climb
+  [3] deals_ipos: TotalEnergies Commits Additional $166 Million to Adani Green Renewable Venture
