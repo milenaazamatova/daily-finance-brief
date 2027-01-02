@@ -1,0 +1,70 @@
+Daily Finance Brief run 2027-01-02 13:50 Dubai
+
+Sources:
+  The National (Business): 4
+  Gulf News (Business): 17
+  Khaleej Times (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.khaleejtimes.com/api/v1/collections/business.rss
+  Arabian Business (Business, via Google News): 0
+  Zawya (Business, via Google News): 0
+  Zawya (Economy, via Google News): 0
+  US Federal Reserve (Monetary Policy): 0
+  US Federal Reserve (Banking Regulation): 0
+  US Federal Reserve (Speeches): 0
+  CNBC (Finance): 0
+  CNBC (Business): 0
+  CNBC (Economy): 0
+  CNBC (Earnings): 0
+  CNBC (Investing): 0
+  WSJ (Markets): 1
+  WSJ (US Business): 10
+  WSJ (Economy): 2
+  New York Times (Business): 7
+  New York Times (Economy): 1
+  New York Times (DealBook): 0
+  South China Morning Post (Business): 6
+  South China Morning Post (China Economy): 5
+  South China Morning Post (Companies): 3
+  China economy (search - Reuters, FT, Bloomberg): 100
+  The Bell: 0
+  bne IntelliNews (Russia, via Google News): 68
+  Russia economy (search - Reuters, FT, Bloomberg): 58
+  Bank of Russia (Events & press releases, in Russian): 0
+  European Central Bank (Press Releases): 0
+  Bank of England (News): 0
+  Bank of Japan (What's New): 0
+  Reuters (Business, via Google News): 15
+  Reuters (Markets, via Google News): 2
+  Financial Times (Markets): 6
+  Financial Times (Companies): 18
+  Financial Times (Global Economy): 2
+  BBC (Business): 2
+  The Guardian (Business): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/uk/business/rss
+  The Guardian (Economics): FAILED HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss
+  Economic Times (Markets): 16
+  Investing.com (Stock Market News): 10
+  Investing.com (Economy): 2
+  Investing.com (Forex): 0
+  Investing.com (Commodities): 2
+  Investing.com (Economic Indicators): 0
+  Finnhub (general): 39
+  Finnhub (forex): 1
+  Finnhub (merger): 1
+
+Articles: 398 fetched, 265 after dedupe
+Relevance filter: 125 kept, 140 dropped
+Brief 2027-01-02: 8 stories
+
+TOP STORIES
+  [5] GLOBAL oil_energy: US Suspends Hormuz Transit Support as Conflict with Iran Reignites
+  [4] GLOBAL oil_energy: EU Officially Ends Russian LNG Imports in Fresh Blow to Moscow
+  [4] CHINA  banking: China Establishes First Financial Law to Bar Unapproved Offshore Institutions
+  [4] UAE    rates_macro: Saudi Arabia Approves $67 Billion Borrowing Plan for 2027 Amid Economic Pressure
+  [4] US     rates_macro: Trump’s Higher Auto Tariffs Escalate Trade Friction with Canada and Global Suppliers
+UAE (1)
+  [3] markets: UAE Property Outlook 2027 Opens Negotiating Window for Tenants and Buyers
+US (0)
+CHINA (1)
+  [3] companies: China’s Car Industry Faces Vicious Price Competition and Weak Demand in 2027
+RUSSIA (1)
+  [3] rates_macro: Russia Imposes Higher Taxes on Deposit Interest and Dividends Amid Rising Fiscal Demands
+GLOBAL (0)
